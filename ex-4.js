@@ -8,9 +8,11 @@ const todos = [
 
 function getCompletedTodo(todos) {
   // Start coding here
+  return todos.filter((element) => element.completed ===true)
 }
 
-getCompletedTodo(todos);
+console.log(getCompletedTodo(todos));
+ 
 
 /* 
 	Output:
